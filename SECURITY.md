@@ -1,13 +1,9 @@
 # Security
 
-This candidate is under private review. No public reporting channel is live.
-During review, use the private channel through which you received the build.
-Do not post vulnerability details in issues, pull requests or public logs.
-
-For public release, maintainers must enable and verify GitHub private
-vulnerability reporting. Once enabled, open the repository's Security
-tab and select Report a vulnerability. Include the revision, Python version,
-impact and a minimal synthetic input. Omit secrets and customer data.
+When enabled, report vulnerabilities privately through [GitHub private vulnerability reporting](https://github.com/Austineimaz/workflow-check/security/advisories/new).
+If the link is unavailable, do not post details publicly.
+Include the Python version, revision, expected behaviour, impact and minimal
+synthetic reproduction. Keep sensitive details out of public issues and logs.
 
 Run a trusted copy against a trusted regular local file. Symlinks are followed
 and concurrent path replacement can bypass file type checks. Avoid network

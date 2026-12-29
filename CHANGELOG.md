@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## v0.1.0
 
 - Added offline validation of trigger, numbered steps, inputs and outputs.
 - Added line diagnostics for malformed items, duplicate sections and unsupported

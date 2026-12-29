@@ -37,7 +37,7 @@ The checker rejects fence markers at the start of a trimmed line.
 Supply a trusted regular UTF-8 file up to 1 MiB without NUL bytes.
 A UTF-8 byte order mark is accepted.
 
-Unreleased review copy. No public licence granted.
+Distributed under the [MIT licence](LICENSE).
 
 ## Limits and examples
 
